@@ -1,0 +1,18 @@
+train/test = 1168/629;  FAST_MODE=False
+[lib/c01_config.py] done in 1.0s
+core loaded
+[lib/c02_core.py] done in 0.0s
+training functions loaded
+[lib/c03_train_fns.py] done in 0.0s
+training diagnostics loaded
+[lib/c04_train_diag_fns.py] done in 0.0s
+geometry functions loaded
+[lib/c05_geometry.py] done in 0.0s
+inference functions loaded
+[lib/c06_infer_fns.py] done in 0.0s
+[lib/clamped_fns.py] done in 0.0s
+[lib/infer_k.py] done in 0.0s
+kT/E0=0.0001: per presentation, integrated squared force 2.4939e-04 (9.6 kT), net heat to bath -9.14e-04 (-35.23 kT), ratio -3.666
+kT/E0=0.001: per presentation, integrated squared force 2.4609e-03 (9.5 kT), net heat to bath -7.80e-03 (-30.06 kT), ratio -3.169
+kT/E0=0.01: per presentation, integrated squared force 3.0167e-02 (11.6 kT), net heat to bath -4.20e-02 (-16.17 kT), ratio -1.391
+[sims/control_fixed_clamp.py] done in 130.2s

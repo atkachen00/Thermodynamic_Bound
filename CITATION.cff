@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software."
+title: "Thermodynamic_Bound: reproduction code for 'Thermodynamic cost of inference and learning in physical neural networks'"
+authors:
+  - family-names: Tkachenko
+    given-names: Alexei V.
+    orcid: "https://orcid.org/0000-0003-1291-243X"
+    affiliation: "Center for Functional Nanomaterials, Brookhaven National Laboratory"
+repository-code: "https://github.com/atkachen00/Thermodynamic_Bound"
+version: "2.0"
+date-released: "2026-12-02"
